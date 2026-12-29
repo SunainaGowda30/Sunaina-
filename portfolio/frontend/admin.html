@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Portfolio Admin | Sunaina N.</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <section id="login-view" class="glass-card admin-login">
+      <p class="eyebrow">PRIVATE PORTFOLIO MANAGEMENT</p>
+      <h1>Admin Login</h1>
+      <form id="login-form">
+        <label>Email<input name="email" type="email" autocomplete="username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+        <button class="btn primary" type="submit">Login</button>
+        <p id="login-status" role="status"></p>
+      </form>
+    </section>
+
+    <section id="dashboard-view" hidden>
+      <header class="admin-header">
+        <div><p>PRIVATE DASHBOARD</p><h1>Manage Portfolio</h1></div>
+        <button id="logout-button" class="btn secondary" type="button">Logout</button>
+      </header>
+      <div class="admin-tabs" role="tablist">
+        <button class="active" data-tab="messages">Messages</button>
+        <button data-tab="projects">Projects</button>
+        <button data-tab="skills">Skills</button>
+        <button data-tab="achievements">Achievements</button>
+      </div>
+      <p id="admin-status" role="status"></p>
+      <section class="admin-panel" id="tab-messages">
+        <h2>Contact Messages</h2>
+        <div id="message-list" class="admin-list"></div>
+      </section>
+      <section class="admin-panel" id="tab-projects" hidden>
+        <div class="panel-title"><h2>Projects</h2><button id="new-project" class="btn primary" type="button">Add Project</button></div>
+        <form id="project-form" class="admin-form" hidden>
+          <input name="_id" type="hidden">
+          <label>Title<input name="title" required maxlength="120"></label>
+          <label>Summary<textarea name="summary" required maxlength="2000"></textarea></label>
+          <label>Technologies (comma-separated)<input name="technologies" required></label>
+          <label>Tags (comma-separated)<input name="tags" required></label>
+          <label>Problem<textarea name="problem" maxlength="2000"></textarea></label>
+          <label>Solution<textarea name="solution" maxlength="2000"></textarea></label>
+          <label>Objectives<textarea name="objectives" maxlength="2000"></textarea></label>
+          <label>Contribution<textarea name="contribution" maxlength="2000"></textarea></label>
+          <button class="btn primary" type="submit">Save Project</button>
+        </form>
+        <div id="project-list" class="admin-list"></div>
+      </section>
+      <section class="admin-panel" id="tab-skills" hidden>
+        <div class="panel-title"><h2>Skills</h2><button id="new-skill" class="btn primary" type="button">Add Skill</button></div>
+        <form id="skill-form" class="admin-form" hidden>
+          <input name="_id" type="hidden">
+          <label>Name<input name="name" required maxlength="80"></label>
+          <label>Category<input name="category" required maxlength="80"></label>
+          <label>Description<input name="description" maxlength="500"></label>
+          <label><input name="learning" type="checkbox"> Currently learning</label>
+          <button class="btn primary" type="submit">Save Skill</button>
+        </form>
+        <div id="skill-list" class="admin-list"></div>
+      </section>
+      <section class="admin-panel" id="tab-achievements" hidden>
+        <div class="panel-title"><h2>Achievements</h2><button id="new-achievement" class="btn primary" type="button">Add Achievement</button></div>
+        <form id="achievement-form" class="admin-form" hidden>
+          <input name="_id" type="hidden">
+          <label>Title<input name="title" required maxlength="120"></label>
+          <label>Description<input name="description" maxlength="500"></label>
+          <label>Category<input name="category" maxlength="80"></label>
+          <label>Date<input name="date" maxlength="40"></label>
+          <button class="btn primary" type="submit">Save Achievement</button>
+        </form>
+        <div id="achievement-list" class="admin-list"></div>
+      </section>
+    </section>
+  </main>
+  <script src="admin.js"></script>
+</body>
+</html>

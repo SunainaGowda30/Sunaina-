@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sunaina N. - Artificial Intelligence and Machine Learning student and aspiring Software & AI Engineer">
+  <meta name="keywords" content="Sunaina N, AI developer, machine learning student, software engineer, portfolio">
+  <meta name="author" content="Sunaina N.">
+  <meta name="theme-color" content="#07111f">
+  <meta property="og:title" content="Sunaina N. | AI & ML Developer Portfolio">
+  <meta property="og:description" content="Portfolio of Sunaina N., AI & ML student and aspiring Software & Artificial Intelligence Engineer.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og-image.svg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <title>Sunaina N. | AI & ML Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="navy">
+  <div class="loader" aria-hidden="true"><span></span></div>
+  <div class="page-glow" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"><span></span></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo" aria-label="Sunaina N. home">SUNAINA<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#frontend">Frontend</a></li>
+        <li><a href="#backend">Backend</a></li>
+        <li><a href="#database">Database</a></li>
+        <li><a href="#ai-ml">AI & ML</a></li>
+        <li><a href="#assistant">Assistant</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume-analyzer">Resume Analyzer</a></li>
+        <li><a href="#recruiter">Recruiter Mode</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#career">Career</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-button" id="theme-toggle" aria-label="Switch to light mode" title="Toggle theme">
+        <span id="theme-icon" aria-hidden="true">☀</span>
+      </button>
+      <button class="icon-button" id="settings-toggle" aria-label="Open theme settings" aria-expanded="false" aria-controls="theme-panel">⚙</button>
+    </div>
+  </header>
+
+  <aside class="theme-panel" id="theme-panel" aria-label="Theme customization" aria-hidden="true">
+    <div class="panel-heading"><div><p>CUSTOMIZE</p><h2>Portfolio Theme</h2></div><button id="settings-close" aria-label="Close theme settings">×</button></div>
+    <label class="control-label">Color mode
+      <button class="panel-mode" id="panel-mode">Switch to light mode</button>
+    </label>
+    <fieldset class="theme-options">
+      <legend>Background theme</legend>
+      <button class="theme-swatch active" data-theme-choice="navy"><span class="swatch navy"></span>Navy</button>
+      <button class="theme-swatch" data-theme-choice="aurora"><span class="swatch aurora"></span>Aurora</button>
+      <button class="theme-swatch" data-theme-choice="cosmos"><span class="swatch cosmos"></span>Cosmos</button>
+      <button class="theme-swatch" data-theme-choice="ocean"><span class="swatch ocean"></span>Ocean</button>
+      <button class="theme-swatch" data-theme-choice="sunset"><span class="swatch sunset"></span>Sunset</button>
+    </fieldset>
+    <label class="control-label accent-control">Accent color<input id="accent-color" type="color" value="#5e7cff"></label>
+  </aside>
+  <div class="panel-backdrop" id="panel-backdrop" hidden></div>
+
+  <main id="main">
+    <section class="hero section-anchor" id="home">
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> WELCOME TO MY DIGITAL WORLD</p>
+        <h1>Hi, I'm <span class="gradient-text">Sunaina N.</span></h1>
+        <h2><span id="typing-text" aria-live="polite">AI & ML Student</span><span class="cursor" aria-hidden="true"></span></h2>
+        <p class="hero-copy">Passionate about Artificial Intelligence, Machine Learning, Software Development and creating innovative solutions to real-world problems.</p>
+        <div class="actions">
+          <a href="#projects" class="btn primary">View Projects <span aria-hidden="true">↗</span></a>
+          <a href="#contact" class="btn secondary">Contact Me</a>
+          <a href="assets/Sunaina-N-Resume.html" download class="btn ghost">Download Resume <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/SunainaGowda30" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://instagram.com/ofx_queen_30_" target="_blank" rel="noopener noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="profile-core"><span>SN</span></div>
+        <div class="floating-chip chip-one">🤖 AI & ML</div>
+        <div class="floating-chip chip-two">💻 Software</div>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="about">
+      <div class="section-heading reveal"><p>GET TO KNOW ME</p><h2>About <span>Me</span></h2></div>
+      <article class="glass-card about-card reveal">
+        <div>
+          <p class="card-kicker">HELLO! I'M SUNAINA N.</p>
+          <p>I am an enthusiastic Artificial Intelligence and Machine Learning student at Government Tool Room and Training Centre, Magadi. I am passionate about software development, emerging technologies and solving real-world problems.</p>
+          <p>I enjoy building innovative projects combining AI, programming and automation. My goal is to become a skilled Software and AI Engineer and contribute to meaningful technology solutions.</p>
+        </div>
+        <div class="stats" aria-label="Portfolio highlights">
+          <div><strong>AI</strong><small>My Interest</small></div>
+          <div><strong>2+</strong><small>Featured Projects</small></div>
+          <div><strong>∞</strong><small>Learning Mindset</small></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-anchor" id="skills">
+      <div class="section-heading reveal"><p>MY TECHNICAL EXPERTISE</p><h2>My <span>Skills</span></h2></div>
+      <div class="skills-grid" id="skills-grid">
+        <article class="skill-card reveal"><span>🌐</span><h3>HTML</h3><p>Web Development</p></article>
+        <article class="skill-card reveal"><span>🎨</span><h3>CSS</h3><p>Web Design</p></article>
+        <article class="skill-card reveal"><span>⚡</span><h3>JavaScript</h3><p>Web Programming</p></article>
+        <article class="skill-card reveal"><span>🐍</span><h3>Python</h3><p>Programming</p></article>
+        <article class="skill-card reveal"><span>💻</span><h3>C</h3><p>Programming</p></article>
+        <article class="skill-card reveal"><span>⚙️</span><h3>C++</h3><p>Programming</p></article>
+        <article class="skill-card reveal"><span>☕</span><h3>Java</h3><p>Programming</p></article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="skills-dashboard">
+      <div class="section-heading reveal"><p>SKILLS AT A GLANCE</p><h2>Interactive Skills <span>Dashboard</span></h2></div>
+      <div class="dashboard-controls reveal" aria-label="Filter skills dashboard">
+        <button class="filter-button active" data-skill-filter="all">All</button>
+        <button class="filter-button" data-skill-filter="programming">Programming</button>
+        <button class="filter-button" data-skill-filter="web">Web Development</button>
+        <button class="filter-button" data-skill-filter="aiml">AI & ML</button>
+      </div>
+      <div class="dashboard-grid" id="dashboard-grid">
+        <article class="glass-card dashboard-category reveal" data-skill-category="programming">
+          <span>01</span><h3>Programming</h3><p>C, C++, Java and Python</p><div class="skill-meter"><i style="width:100%"></i></div><small>4 listed technologies</small>
+        </article>
+        <article class="glass-card dashboard-category reveal" data-skill-category="web">
+          <span>02</span><h3>Web Development</h3><p>HTML, CSS and JavaScript</p><div class="skill-meter"><i style="width:100%"></i></div><small>3 listed technologies</small>
+        </article>
+        <article class="glass-card dashboard-category reveal" data-skill-category="aiml">
+          <span>03</span><h3>AI & ML</h3><p>Artificial Intelligence, Machine Learning and Computer Vision</p><div class="skill-meter"><i style="width:100%"></i></div><small>3 listed technology areas</small>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="frontend">
+      <div class="section-heading reveal"><p>INTERACTIVE WEB EXPERIENCES</p><h2>Frontend <span>Development</span></h2></div>
+      <div class="domain-grid">
+        <article class="glass-card domain-card reveal"><span>⌘</span><h3>HTML5 & CSS3</h3><p>Semantic structure, responsive layouts and reusable visual components.</p></article>
+        <article class="glass-card domain-card reveal"><span>JS</span><h3>JavaScript</h3><p>Interactive interfaces, DOM updates, form handling and browser APIs.</p></article>
+        <article class="glass-card domain-card reveal"><span>↗</span><h3>Responsive UI</h3><p>Mobile-first layouts, accessible navigation and adaptive components.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="backend">
+      <div class="section-heading reveal"><p>SERVER-SIDE ENGINEERING</p><h2>Backend <span>Development</span></h2></div>
+      <div class="domain-grid">
+        <article class="glass-card domain-card reveal"><span>NODE</span><h3>Node.js & Express</h3><p>This portfolio uses Express routes, middleware, validation and secure API responses.</p></article>
+        <article class="glass-card domain-card reveal"><span>API</span><h3>REST APIs</h3><p>Contact submission, health checks and private authenticated administration.</p></article>
+        <article class="glass-card domain-card reveal"><span>LOCK</span><h3>Security</h3><p>Environment configuration, rate limiting, secure headers and authenticated admin access.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="database">
+      <div class="section-heading reveal"><p>DATA MANAGEMENT</p><h2>Database <span>Technologies</span></h2></div>
+      <div class="domain-grid">
+        <article class="glass-card domain-card reveal"><span>M</span><h3>MongoDB</h3><p>Document database used for contact messages, projects and admin accounts.</p></article>
+        <article class="glass-card domain-card reveal"><span>MOD</span><h3>Mongoose</h3><p>Schema-based models and validation for application data.</p></article>
+        <article class="glass-card domain-card reveal"><span>ENV</span><h3>Data Privacy</h3><p>Private message and admin collections are not publicly exposed.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="ai-ml">
+      <div class="section-heading reveal"><p>INTELLIGENT SOLUTIONS</p><h2>AI & <span>Machine Learning</span></h2></div>
+      <article class="glass-card ai-card reveal">
+        <p>I am currently studying Artificial Intelligence and Machine Learning and developing project concepts around computer vision and automation.</p>
+        <div class="learning-labels"><span>Python</span><span>Computer Vision</span><span>Artificial Intelligence</span><span>Machine Learning</span></div>
+        <p class="learning-note"><strong>Currently learning:</strong> deeper machine learning concepts and practical model development. No additional frameworks or production models are claimed here.</p>
+      </article>
+    </section>
+
+    <section class="section section-anchor" id="innovation-lab">
+      <div class="section-heading reveal"><p>EXPERIMENTS WITH PURPOSE</p><h2>AI Innovation <span>Lab</span></h2></div>
+      <p class="lab-intro reveal">Interactive demonstrations based on the same problem-solving themes explored in my portfolio projects. These browser demos are educational simulations, not trained production models.</p>
+      <div class="innovation-grid">
+        <article class="glass-card innovation-card reveal">
+          <p class="card-kicker">SAFER ROADS</p>
+          <h3>Driver Monitoring Scenario</h3>
+          <p>Choose an observed driver condition to see how a monitoring system could prioritize a safety response.</p>
+          <label for="driver-scenario">Observed condition</label>
+          <select id="driver-scenario">
+            <option value="normal">Normal attentive driving</option>
+            <option value="drowsy">Possible drowsiness</option>
+            <option value="distracted">Possible distraction</option>
+            <option value="phone">Unsafe phone use</option>
+          </select>
+          <button class="btn primary" type="button" id="run-driver-demo">Analyze Scenario</button>
+          <div class="demo-output" id="driver-demo-output" role="status" aria-live="polite">Select a scenario to begin.</div>
+        </article>
+        <article class="glass-card innovation-card reveal">
+          <p class="card-kicker">FIRE SAFETY</p>
+          <h3>Fire Response Prioritizer</h3>
+          <p>Compare two environment indicators to understand how an automated system could prioritize a safer response.</p>
+          <label for="fire-confidence">Detection confidence</label>
+          <input id="fire-confidence" type="range" min="0" max="100" value="75">
+          <output id="fire-confidence-value" for="fire-confidence">75%</output>
+          <label for="fire-distance">Estimated distance</label>
+          <select id="fire-distance">
+            <option value="near">Near the robot</option>
+            <option value="medium">Moderate distance</option>
+            <option value="far">Far from the robot</option>
+          </select>
+          <button class="btn primary" type="button" id="run-fire-demo">Prioritize Response</button>
+          <div class="demo-output" id="fire-demo-output" role="status" aria-live="polite">Adjust the indicators to begin.</div>
+        </article>
+        <article class="glass-card innovation-card reveal">
+          <p class="card-kicker">REAL-WORLD VALUE</p>
+          <h3>Why These Systems Matter</h3>
+          <p>Artificial intelligence can support faster, more consistent decisions when paired with human oversight.</p>
+          <ul class="innovation-principles">
+            <li><strong>Firefighting Robot:</strong> reduce direct human exposure in dangerous conditions.</li>
+            <li><strong>Safe_Ride AI:</strong> provide timely alerts for risky driver behaviour.</li>
+            <li><strong>Responsible use:</strong> model output should assist—not replace—human judgment.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="assistant">
+      <div class="section-heading reveal"><p>ASK ABOUT MY JOURNEY</p><h2>AI <span>Assistant</span></h2></div>
+      <div class="assistant-card glass-card reveal">
+        <div class="assistant-avatar" aria-hidden="true">SN</div>
+        <div>
+          <p id="assistant-mode" class="assistant-mode">Demo mode — no AI API key is configured.</p>
+          <div id="assistant-messages" class="assistant-messages" aria-live="polite">
+            <p class="assistant-bubble">Hi! I can introduce Sunaina, explain her projects, education and interests, or help you navigate the portfolio.</p>
+          </div>
+          <form id="assistant-form" class="assistant-form">
+            <label class="sr-only" for="assistant-input">Ask the portfolio assistant</label>
+            <input id="assistant-input" maxlength="500" placeholder="Ask about projects, skills or education..." required>
+            <button class="btn secondary" type="button" id="voice-input" aria-label="Ask using your voice">🎤 Voice</button>
+            <button class="btn primary" type="submit">Ask <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="voice-controls">
+            <button class="text-button" type="button" id="voice-output-toggle" aria-pressed="true">Voice replies: On</button>
+            <small id="voice-status" role="status" aria-live="polite"></small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="projects">
+      <div class="section-heading reveal"><p>WHAT I'VE BEEN BUILDING</p><h2>My <span>Projects</span></h2></div>
+      <div class="project-controls reveal">
+        <label class="search-box"><span class="sr-only">Search projects</span><input id="project-search" type="search" placeholder="Search projects or technologies"></label>
+        <div class="filters" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="all">All</button>
+          <button class="filter-button" data-filter="robotics">Robotics</button>
+          <button class="filter-button" data-filter="python">Python</button>
+          <button class="filter-button" data-filter="ai">AI</button>
+        </div>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+        <article class="project-card reveal" data-project-tags="robotics automation ai" data-project-name="Firefighting Robot robotics automation ai">
+          <div class="project-top"><span class="project-icon">🤖</span><span class="project-number">01</span></div>
+          <img class="project-image" src="assets/firefighting-robot.svg" alt="Conceptual illustration of a firefighting robot" loading="lazy" decoding="async">
+          <h3>Firefighting Robot</h3>
+          <p>An autonomous or remotely controlled robot designed to detect, navigate towards and extinguish fires. It aims to reduce risks to firefighters in dangerous environments.</p>
+          <div class="tech"><span>Robotics</span><span>Automation</span><span>AI</span></div>
+          <a class="project-link" href="https://github.com/SunainaGowda30" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+          <details class="project-details"><summary>View project details</summary><div>
+            <h4>Problem</h4><p>Fire environments are dangerous for firefighters and require safer ways to approach and control fire situations.</p>
+            <h4>Solution</h4><p>A robot concept designed to detect fire, approach it and extinguish it while reducing direct firefighter exposure.</p>
+            <h4>Objectives</h4><p>Explore fire detection, navigation toward a fire source and fire extinguishing using robotics and automation.</p>
+            <h4>Technologies</h4><p>Robotics, automation and AI concepts.</p>
+            <h4>My contribution</h4><p>I worked on the project as a student developer, with the exact implementation responsibilities available to discuss directly.</p>
+          </div></details>
+        </article>
+        <article class="project-card reveal" data-project-tags="python ai computer-vision" data-project-name="Safe_Ride AI computer vision drowsiness distraction phone safety alerts python">
+          <div class="project-top"><span class="project-icon">🚗</span><span class="project-number">02</span></div>
+          <img class="project-image" src="assets/safe-ride-ai.svg" alt="Conceptual illustration of Safe_Ride AI driver monitoring" loading="lazy" decoding="async">
+          <h3>Safe_Ride AI</h3>
+          <p>A real-time driver monitoring system using smartphone cameras and computer vision to detect drowsiness, distraction and unsafe phone usage, sending instant alerts to improve road safety.</p>
+          <div class="tech"><span>Artificial Intelligence</span><span>Computer Vision</span><span>Python</span></div>
+          <a class="project-link" href="https://github.com/SunainaGowda30" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a>
+          <details class="project-details"><summary>View project details</summary><div>
+            <h4>Problem</h4><p>Drowsiness, distraction and unsafe phone usage can reduce driver awareness and increase road risk.</p>
+            <h4>Solution</h4><p>Safe_Ride AI is a real-time driver monitoring concept using smartphone cameras and computer vision to identify unsafe behavior.</p>
+            <h4>Monitoring areas</h4><p>Drowsiness detection, distraction detection and unsafe phone usage detection.</p>
+            <h4>Safety alerts</h4><p>The project is intended to provide instant alerts to encourage safer driving behavior.</p>
+            <h4>Technologies</h4><p>Artificial intelligence, computer vision and Python.</p>
+          </div></details>
+        </article>
+      </div>
+      <p class="empty-projects" id="empty-projects" hidden>No projects match your search.</p>
+    </section>
+
+    <section class="section section-anchor" id="project-explainer">
+      <div class="section-heading reveal"><p>FROM IDEA TO RESULT</p><h2>Project <span>Explainer</span></h2></div>
+      <div class="explainer-grid">
+        <article class="glass-card explainer-card reveal">
+          <p class="card-kicker">FIREFIGHTING ROBOT</p>
+          <h3>Detection → Navigation → Extinguishing</h3>
+          <ol><li>Detect fire or heat in the environment.</li><li>Navigate toward the fire source using robot control logic.</li><li>Activate the extinguishing mechanism.</li></ol>
+          <p><strong>Architecture:</strong> sensors/input → detection logic → navigation control → actuator/output.</p>
+          <p><strong>Technologies:</strong> robotics, automation and AI concepts.</p>
+        </article>
+        <article class="glass-card explainer-card reveal">
+          <p class="card-kicker">SAFE_RIDE AI</p>
+          <h3>Camera → Detection → Safety Alert</h3>
+          <ol><li>Capture driver behaviour through a smartphone camera.</li><li>Use computer vision to identify drowsiness, distraction or phone usage.</li><li>Generate a timely safety alert.</li></ol>
+          <p><strong>Architecture:</strong> camera input → vision processing → behaviour classification → alert/output.</p>
+          <p><strong>Technologies:</strong> Python, artificial intelligence and computer vision.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="resume-analyzer">
+      <div class="section-heading reveal"><p>RECRUITER SCREENING TOOL</p><h2>AI Resume <span>Analyzer</span></h2></div>
+      <article class="glass-card analyzer-card reveal">
+        <div>
+          <h3>Compare a resume with an AI/ML internship profile</h3>
+          <p>Upload a PDF, DOCX or TXT resume (maximum 2 MB). The analysis uses keyword matching and is an initial screening aid—not a guarantee of suitability or a claim of advanced experience.</p>
+          <ul class="analysis-criteria"><li>Python</li><li>Machine Learning</li><li>Artificial Intelligence</li><li>Computer Vision</li><li>Git/GitHub</li><li>Problem solving</li></ul>
+        </div>
+        <form id="resume-form">
+          <label class="sr-only" for="resume-file">Resume file</label>
+          <input id="resume-file" name="resume" type="file" accept=".pdf,.docx,.txt,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,text/plain" required>
+          <button class="btn primary" type="submit" id="analyze-button">Analyze Resume</button>
+          <p id="resume-status" role="status" aria-live="polite"></p>
+        </form>
+        <div id="resume-results" class="resume-results" hidden>
+          <div class="match-score"><strong id="match-percentage">0%</strong><span>match score</span></div>
+          <div><h4>Detected skills</h4><div id="detected-skills" class="learning-labels"></div></div>
+          <div><h4>Suggested improvements</h4><ul id="resume-suggestions"></ul></div>
+          <p id="resume-disclaimer" class="analysis-disclaimer"></p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-anchor" id="recruiter">
+      <div class="section-heading reveal"><p>FOR RECRUITERS</p><h2>Recruiter <span>Mode</span></h2></div>
+      <article class="glass-card recruiter-card reveal">
+        <div><p class="card-kicker">SUNAINA N.</p><h3>AI & ML Student | Aspiring Software & AI Engineer</h3>
+          <p>Currently pursuing Artificial Intelligence and Machine Learning at Government Tool Room and Training Centre, Magadi.</p>
+          <div class="recruiter-actions">
+            <a class="btn primary" href="assets/Sunaina-N-Resume.html" download>Download Resume</a>
+            <a class="btn secondary" href="mailto:sunaina30042007@gmail.com?subject=AI%20or%20ML%20Internship%20Opportunity">Discuss Internship Opportunity</a>
+          </div>
+        </div>
+        <div class="recruiter-summary">
+          <div><strong>Education</strong><span>AI & ML — Government Tool Room and Training Centre, Magadi</span></div>
+          <div><strong>Projects</strong><span>Firefighting Robot; Safe_Ride AI</span></div>
+          <div><strong>Contact</strong><span>sunaina30042007@gmail.com</span></div>
+          <div><strong>GitHub</strong><a href="https://github.com/SunainaGowda30" target="_blank" rel="noopener noreferrer">SunainaGowda30 ↗</a></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="section section-anchor" id="education">
+      <div class="section-heading reveal"><p>MY ACADEMIC JOURNEY</p><h2>My <span>Education</span></h2></div>
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <span class="timeline-dot"></span><p class="date">CURRENT EDUCATION</p>
+          <h3>Artificial Intelligence & Machine Learning</h3>
+          <p>Government Tool Room and Training Centre, Magadi</p>
+          <small>Currently pursuing my technical education.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="achievements">
+      <div class="section-heading reveal"><p>MY MILESTONES</p><h2>Achievements & <span>Interests</span></h2></div>
+      <div class="skills-grid" id="achievements-grid">
+        <article class="skill-card reveal"><span>🏆</span><h3>Smart India Hackathon</h3><p>SIH participation</p></article>
+        <article class="skill-card reveal"><span>🥇</span><h3>IndiaSkills</h3><p>State-level participation</p></article>
+        <article class="skill-card reveal"><span>🏃‍♀️</span><h3>Athletics</h3><p>State-level athletics</p></article>
+        <article class="skill-card reveal"><span>🏅</span><h3>Long Jump</h3><p>Sports interest</p></article>
+        <article class="skill-card reveal"><span>🎤</span><h3>Singing</h3><p>Creative interest</p></article>
+        <article class="skill-card reveal"><span>💃</span><h3>Dancing</h3><p>Creative interest</p></article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="journey">
+      <div class="section-heading reveal"><p>HOW I'M GROWING</p><h2>Coding <span>Journey</span></h2></div>
+      <div class="journey-grid">
+        <article class="glass-card journey-card reveal"><span>01</span><h3>Programming foundations</h3><p>Learning C, C++, Java and Python while building technical foundations.</p></article>
+        <article class="glass-card journey-card reveal"><span>02</span><h3>Web development</h3><p>Building responsive interfaces with HTML, CSS and JavaScript.</p></article>
+        <article class="glass-card journey-card reveal"><span>03</span><h3>AI & ML direction</h3><p>Exploring artificial intelligence, machine learning and computer vision through academic and project work.</p></article>
+      </div>
+    </section>
+
+    <section class="section section-anchor" id="career">
+      <div class="section-heading reveal"><p>WHERE I'M HEADED</p><h2>Career <span>Goal</span></h2></div>
+      <article class="glass-card career-card reveal">
+        <h3>Aspiring Software & AI Engineer</h3>
+        <p>My ambition is to build a successful career in software engineering and artificial intelligence, develop innovative technology solutions and continuously expand my knowledge.</p>
+      </article>
+    </section>
+
+    <section class="section contact-section section-anchor" id="contact">
+      <div class="section-heading reveal"><p>LET'S CONNECT</p><h2>Contact <span>Me</span></h2></div>
+      <div class="contact-layout">
+        <article class="glass-card contact-intro reveal">
+          <h3>Let's Create Something Amazing!</h3>
+          <p>I'm always interested in learning, connecting, collaborating and exploring new opportunities.</p>
+          <a href="mailto:sunaina30042007@gmail.com" class="btn primary">Email Me</a>
+          <p class="email">sunaina30042007@gmail.com</p>
+          <p class="email">GitHub: <a href="https://github.com/SunainaGowda30" target="_blank" rel="noopener noreferrer">SunainaGowda30 ↗</a></p>
+          <button class="copy-email" id="copy-email" type="button">Copy Email</button>
+        </article>
+        <form class="glass-card contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <label>Name<input type="text" name="name" autocomplete="name" maxlength="80" required></label>
+            <label>Email<input type="email" name="email" autocomplete="email" maxlength="120" required></label>
+          </div>
+          <label>Subject<input type="text" name="subject" maxlength="120" required></label>
+          <label>Message<textarea name="message" rows="5" minlength="10" maxlength="2000" required></textarea></label>
+          <button type="submit" class="btn primary" id="submit-button"><span>Send Message</span><span aria-hidden="true">↗</span></button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Sunaina N. | Designed with ❤️</p>
+  </footer>
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
